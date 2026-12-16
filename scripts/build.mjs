@@ -79,11 +79,34 @@ export function toFilms(rows) {
   return out;
 }
 
+const SHEET_COPY = path.join(ROOT, "data/sheet.csv");   // dernière copie lue du tableau, en secours
 async function fetchSheet() {
   const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${GID}`;
-  const r = await fetch(url, { redirect: "follow" });
-  if (!r.ok) throw new Error(`Lecture du tableau impossible (${r.status})`);
-  return parseCSV(await r.text());
+  let lastErr;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const r = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const text = await r.text();
+      const rows = parseCSV(text);
+      if (rows.length < 2) throw new Error("tableau vide");
+      await mkdir(path.dirname(SHEET_COPY), { recursive: true });
+      await writeFile(SHEET_COPY, text);
+      return rows;
+    } catch (e) {
+      lastErr = e;
+      console.warn(`! Lecture du tableau, essai ${attempt}/4 : ${e.cause?.code || e.message}`);
+      if (attempt < 4) await sleep(15000 * attempt);
+    }
+  }
+  // Google injoignable : on garde la page en ligne avec la dernière version connue du tableau
+  try {
+    const text = await readFile(SHEET_COPY, "utf8");
+    console.warn("! Tableau injoignable : page reconstruite avec la dernière copie connue.");
+    return parseCSV(text);
+  } catch {
+    throw new Error(`Lecture du tableau impossible : ${lastErr?.message}`);
+  }
 }
 
 /* ---------------- TMDB ---------------- */
