@@ -1676,7 +1676,7 @@
  },
  "deux procureurs|2025": {
   "found": false,
-  "t": 1797937073729
+  "t": 1798197433257
  },
  "des preuves d amour|2025": {
   "found": true,
@@ -6198,19 +6198,19 @@
  },
  "la fete du cinema 2025|": {
   "found": false,
-  "t": 1797852463512
+  "t": 1798197432962
  },
  "paddington 1 2 ressortie 2024|": {
   "found": true,
-  "t": 1796929762582,
+  "t": 1798197433293,
   "tmdb": 346648,
   "poster": "/ezRJ5yumJEK3l5EcyGfb0ZZJlzX.jpg",
   "fr": true,
   "tmdbTitle": "Paddington 2",
   "released": "2017-11-05",
-  "pop": 11.2253,
-  "note": 7.494,
-  "votes": 3016,
+  "pop": 11.8191,
+  "note": 7.495,
+  "votes": 3045,
   "allocine": "242201",
   "alloPoster": "https://fr.web.img2.acsta.net/c_310_420/pictures/17/11/14/10/08/1496521.jpg",
   "alloChecked": 1794458874179,
@@ -6218,27 +6218,27 @@
  },
  "soiree le festival prince|": {
   "found": false,
-  "t": 1797852463589
+  "t": 1798197433477
  },
  "cannes 2025|": {
   "found": false,
-  "t": 1797852463607
+  "t": 1798197433486
  },
  "queer panorama|2025": {
   "found": false,
-  "t": 1797852463811
+  "t": 1798197433469
  },
  "hans zimmer concert au cinema|2018": {
   "found": false,
-  "t": 1797852464455
+  "t": 1798197433731
  },
  "le printemps du cinema|": {
   "found": false,
-  "t": 1797852464056
+  "t": 1798197433708
  },
  "quinzaine en salle 2026|": {
   "found": false,
-  "t": 1797852464557
+  "t": 1798197433766
  },
  "coutures|2025": {
   "found": true,
@@ -6690,15 +6690,15 @@
  },
  "i want your sex|2026": {
   "found": true,
-  "t": 1796929763209,
+  "t": 1798197433875,
   "tmdb": 1288059,
   "poster": "/oeAFYZ56LDqucUkm5bZmBi2qRtl.jpg",
   "fr": true,
   "tmdbTitle": "I Want Your Sex",
   "released": "2026-07-29",
-  "pop": 13.3816,
-  "note": 5.93,
-  "votes": 150,
+  "pop": 13.4414,
+  "note": 5.807,
+  "votes": 176,
   "allocine": "1000003998",
   "alloPoster": "https://fr.web.img4.acsta.net/c_310_420/img/15/ad/15adab41a1612c7739f12d034a62f712.jpg",
   "alloChecked": 1796929764720,
@@ -6706,15 +6706,15 @@
  },
  "fjord|2026": {
   "found": true,
-  "t": 1796929763483,
+  "t": 1798197434114,
   "tmdb": 1401459,
   "poster": "/3btHoXx6lJtDJEybsCLhkqhNCb9.jpg",
   "fr": true,
   "tmdbTitle": "Fjord",
   "released": "2026-06-13",
-  "pop": 37.0067,
-  "note": 7.315,
-  "votes": 224,
+  "pop": 26.5918,
+  "note": 7.294,
+  "votes": 267,
   "allocine": "188280",
   "alloPoster": "https://fr.web.img5.acsta.net/c_310_420/img/7d/a3/7da334b5a024f1960d11cefab25107bc.jpg",
   "alloChecked": 1796929767723,
@@ -6722,15 +6722,15 @@
  },
  "wild horse nine|2026": {
   "found": true,
-  "t": 1796929763594,
+  "t": 1798197434132,
   "tmdb": 891621,
   "poster": "/hnBtud9vLr9arsUW8nxrzIz2uA4.jpg",
   "fr": true,
   "tmdbTitle": "Wild Horse Nine",
   "released": "2026-10-30",
-  "pop": 21.322,
-  "note": 7.897,
-  "votes": 397,
+  "pop": 17.0365,
+  "note": 7.9,
+  "votes": 443,
   "allocine": "298024",
   "alloPoster": "https://fr.web.img5.acsta.net/c_310_420/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
   "alloChecked": 1796929770724,
@@ -6738,28 +6738,28 @@
  },
  "gabin|2026": {
   "found": true,
-  "t": 1796929763635,
+  "t": 1798197434289,
   "tmdb": 1312310,
   "poster": "/cVEnzhnfFvfwAeqF7hHAj6hPG7t.jpg",
   "fr": true,
   "tmdbTitle": "Gabin",
   "released": "2026-11-13",
-  "pop": 0.8474,
-  "note": 7.1,
-  "votes": 7,
+  "pop": 1.0009,
+  "note": 7.3,
+  "votes": 9,
   "allocine": null,
   "alloChecked": 1796929770800,
   "alloV": 4
  },
  "merci d etre venu|2026": {
   "found": true,
-  "t": 1796929764079,
+  "t": 1798197434206,
   "tmdb": 1670563,
   "poster": "/IfFdFMprWquDfJok7WqTJ7Y1an.jpg",
   "fr": true,
   "tmdbTitle": "Merci d'être venu",
   "released": "2026-11-25",
-  "pop": 1.4117,
+  "pop": 0.6959,
   "note": 0,
   "votes": 0,
   "allocine": "1000044062",
